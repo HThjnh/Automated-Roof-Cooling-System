@@ -1,0 +1,14 @@
+# Build files
+Debug/
+Release/
+bin/
+obj/
+
+# Log and temp files
+*.log
+*.bak
+
+# Project-specific (optional but recommended)
+.settings/
+.project
+.cproject
